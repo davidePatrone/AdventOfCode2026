@@ -1,0 +1,3 @@
+# No puzzle inputs in public repos
+Day*/puzzle*.txt
+Day*/test*.txt
