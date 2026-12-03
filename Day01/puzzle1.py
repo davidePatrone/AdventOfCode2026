@@ -3,7 +3,7 @@
 
 import numpy as np
 
-input = np.loadtxt("day01.txt")
+input = np.loadtxt("puzzle01.txt")
 unique = np.unique(input)
 unique_count = np.zeros_like(unique)
 
